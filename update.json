@@ -1,6 +1,6 @@
 {
-  "versionCode": 34,
-  "versionName": "4.3",
-  "apkUrl": "https://github.com/emanuelxdark7-ship-it/caramelo-launcher-updates/releases/download/v40/caramelo-launcher-v40.apk",
-  "notes": "Atualização automática configurada. Lixeira, Loja de Temas, atalhos de teclado e mouse."
+  "versionCode": 35,
+  "versionName": "4.4",
+  "apkUrl": "https://github.com/emanuelxdark7-ship-it/caramelo-launcher-updates/releases/download/v41/caramelo-launcher-v41.apk",
+  "notes": "Correção do pacote inválido da v40. Atualização automática, Lixeira, Loja de Temas, atalhos de teclado e mouse."
 }
