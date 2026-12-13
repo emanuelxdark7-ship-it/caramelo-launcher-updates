@@ -1,6 +1,6 @@
 {
-  "versionCode": 46,
-  "versionName": "5.5",
-  "apkUrl": "https://github.com/emanuelxdark7-ship-it/caramelo-launcher-updates/releases/download/v52/caramelo-launcher-v52.apk",
-  "notes": "Icones dos aplicativos preenchem todo o quadrado arredondado, sem canto transparente. Nome dos aplicativos com letra padrao, sem letra grossa. O aplicativo Caramelo Camera nao mudou."
+  "versionCode": 47,
+  "versionName": "5.6",
+  "apkUrl": "https://github.com/emanuelxdark7-ship-it/caramelo-launcher-updates/releases/download/v53/caramelo-launcher-v53.apk",
+  "notes": "Personalizar aplicativos em Personalizacao: selecionar, Concluir, alterar nome e icone. Desinstalar de verdade no botao direito/segurar, com aviso para aplicativo de sistema. Novo aplicativo instalado entra sozinho na area de trabalho, com interruptor opcional para ativar/desativar em Personalizacao > Area de trabalho. O aplicativo Caramelo Camera nao mudou."
 }
