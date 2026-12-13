@@ -1,6 +1,6 @@
 {
-  "versionCode": 37,
-  "versionName": "4.6",
-  "apkUrl": "https://github.com/emanuelxdark7-ship-it/caramelo-launcher-updates/releases/download/v43/caramelo-launcher-v43.apk",
-  "notes": "Corrige o erro ao analisar o pacote na atualização: baixa tudo, confirma o pacote e só depois abre o instalador. IA removida."
+  "versionCode": 38,
+  "versionName": "4.7",
+  "apkUrl": "https://github.com/emanuelxdark7-ship-it/caramelo-launcher-updates/releases/download/v44/caramelo-launcher-v44.apk",
+  "notes": "Backup corrigido (exporta salvando tudo, importa substituindo com prévia), clima de verdade com a localização do aparelho, janela na metade da tela, histórico do navegador e áreas de trabalho virtuais 1 a 4."
 }
