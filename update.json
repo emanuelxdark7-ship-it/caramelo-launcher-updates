@@ -1,6 +1,6 @@
 {
-  "versionCode": 39,
-  "versionName": "4.8",
-  "apkUrl": "https://github.com/emanuelxdark7-ship-it/caramelo-launcher-updates/releases/download/v45/caramelo-launcher-v45.apk",
-  "notes": "Backup antigo: aplicativos voltam nas posicoes salvas (reconstruidos das posicoes). Botoes 1 a 4 das areas virtuais escondidos por padrao; ativar em Configuracoes > Area de trabalho."
+  "versionCode": 40,
+  "versionName": "4.9",
+  "apkUrl": "https://github.com/emanuelxdark7-ship-it/caramelo-launcher-updates/releases/download/v46/caramelo-launcher-v46.apk",
+  "notes": "Aplicativos da area de trabalho nunca ficam um em cima do outro (novo entra em quadradinho livre, arrastar troca de lugar). Configuracoes reorganizadas: backup em Personalizacao. Arquivos, Musica, Fotos, Videos e Editor: botao Selecionar no topo, selecionar um por um ou todos e Mover para a Lixeira."
 }
