@@ -1,6 +1,6 @@
 {
-  "versionCode": 42,
-  "versionName": "5.1",
-  "apkUrl": "https://github.com/emanuelxdark7-ship-it/caramelo-launcher-updates/releases/download/v48/caramelo-launcher-v48.apk",
-  "notes": "Camera de outro dispositivo ganhou o botao Overlay: a janela minimiza para a tela inicial e a camera fica numa caixinha no canto superior esquerdo, que da para mover, redimensionar e tocar para voltar. O aplicativo Caramelo Camera (v2, baixe de novo pelo botao na Camera) agora vira entre camera frontal e traseira sem desconectar e tem Maximizar camera, mostrando so a camera em tela cheia."
+  "versionCode": 43,
+  "versionName": "5.2",
+  "apkUrl": "https://github.com/emanuelxdark7-ship-it/caramelo-launcher-updates/releases/download/v49/caramelo-launcher-v49.apk",
+  "notes": "Overlay da camera sobre outros apps: ao tocar em Overlay na camera de outro dispositivo, o launcher pede a permissao de sobrepor outros apps. Com ela permitida, a camera continua aparecendo sobre o jogo ou qualquer aplicativo, meio transparente (55%) e sem bloquear o toque: da para clicar no que esta embaixo dela. Na janela da Camera da para mudar a transparencia (35%, 55%, 75%, 100%) e fechar o overlay; a notificacao tambem fecha. O aplicativo Caramelo Camera nao mudou."
 }
