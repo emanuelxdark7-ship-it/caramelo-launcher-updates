@@ -1,6 +1,1 @@
-{
-  "versionCode": 47,
-  "versionName": "5.6",
-  "apkUrl": "https://github.com/emanuelxdark7-ship-it/caramelo-launcher-updates/releases/download/v53/caramelo-launcher-v53.apk",
-  "notes": "Personalizar aplicativos em Personalizacao: selecionar, Concluir, alterar nome e icone. Desinstalar de verdade no botao direito/segurar, com aviso para aplicativo de sistema. Novo aplicativo instalado entra sozinho na area de trabalho, com interruptor opcional para ativar/desativar em Personalizacao > Area de trabalho. O aplicativo Caramelo Camera nao mudou."
-}
+{"apkUrl":"https://github.com/emanuelxdark7-ship-it/caramelo-launcher-updates/releases/download/v54/caramelo-launcher-v54.apk","notes":"Aplicativo aberto na barra de aplicativos desaparece na hora ao fechar: se nao estiver fixado, sai da barrinha; se estiver fixado, continua fixado e so perde o pontinho de aberto. Botao direito/segurar no aplicativo aberto da barrinha ganhou Fechar aplicativo. O aplicativo Caramelo Camera nao mudou.","versionCode":48,"versionName":"5.7"}
