@@ -1,6 +1,6 @@
 {
-  "versionCode": 38,
-  "versionName": "4.7",
-  "apkUrl": "https://github.com/emanuelxdark7-ship-it/caramelo-launcher-updates/releases/download/v44/caramelo-launcher-v44.apk",
-  "notes": "Backup corrigido (exporta salvando tudo, importa substituindo com prévia), clima de verdade com a localização do aparelho, janela na metade da tela, histórico do navegador e áreas de trabalho virtuais 1 a 4."
+  "versionCode": 39,
+  "versionName": "4.8",
+  "apkUrl": "https://github.com/emanuelxdark7-ship-it/caramelo-launcher-updates/releases/download/v45/caramelo-launcher-v45.apk",
+  "notes": "Backup antigo: aplicativos voltam nas posicoes salvas (reconstruidos das posicoes). Botoes 1 a 4 das areas virtuais escondidos por padrao; ativar em Configuracoes > Area de trabalho."
 }
