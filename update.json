@@ -1,6 +1,6 @@
 {
-  "versionCode": 41,
-  "versionName": "5.0",
-  "apkUrl": "https://github.com/emanuelxdark7-ship-it/caramelo-launcher-updates/releases/download/v47/caramelo-launcher-v47.apk",
-  "notes": "Barrinha de aplicativos amplia ao passar o mouse (icone cresce e vizinhos acompanham). Animacoes de abrir, fechar, minimizar e restaurar janelas. Liquid Glass em Configuracoes > Personalizacao: vidro transparente com desfoque em todo o launcher. Camera agora pergunta: camera do dispositivo ou de outro dispositivo, com codigo e aplicativo Caramelo Camera para baixar; a camera do outro aparelho aparece numa caixinha que da para mover e redimensionar."
+  "versionCode": 42,
+  "versionName": "5.1",
+  "apkUrl": "https://github.com/emanuelxdark7-ship-it/caramelo-launcher-updates/releases/download/v48/caramelo-launcher-v48.apk",
+  "notes": "Camera de outro dispositivo ganhou o botao Overlay: a janela minimiza para a tela inicial e a camera fica numa caixinha no canto superior esquerdo, que da para mover, redimensionar e tocar para voltar. O aplicativo Caramelo Camera (v2, baixe de novo pelo botao na Camera) agora vira entre camera frontal e traseira sem desconectar e tem Maximizar camera, mostrando so a camera em tela cheia."
 }
