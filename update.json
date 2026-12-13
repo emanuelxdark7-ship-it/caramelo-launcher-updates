@@ -1,6 +1,6 @@
 {
-  "versionCode": 45,
-  "versionName": "5.4",
-  "apkUrl": "https://github.com/emanuelxdark7-ship-it/caramelo-launcher-updates/releases/download/v51/caramelo-launcher-v51.apk",
-  "notes": "Aviso de atualizacao sozinho ao abrir: verifica em segundo plano, mostra selo na barrinha e avisa uma vez por versao. Botao Nao otimizar bateria em Configuracoes > Sistema, para o Android nao matar o overlay da camera em segundo plano. Modo desempenho / reduzir animacoes em Configuracoes > Personalizacao, para tablet fraco nao travar. O aplicativo Caramelo Camera nao mudou."
+  "versionCode": 46,
+  "versionName": "5.5",
+  "apkUrl": "https://github.com/emanuelxdark7-ship-it/caramelo-launcher-updates/releases/download/v52/caramelo-launcher-v52.apk",
+  "notes": "Icones dos aplicativos preenchem todo o quadrado arredondado, sem canto transparente. Nome dos aplicativos com letra padrao, sem letra grossa. O aplicativo Caramelo Camera nao mudou."
 }
