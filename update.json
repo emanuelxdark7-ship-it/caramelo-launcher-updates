@@ -1,6 +1,6 @@
 {
-  "versionCode": 40,
-  "versionName": "4.9",
-  "apkUrl": "https://github.com/emanuelxdark7-ship-it/caramelo-launcher-updates/releases/download/v46/caramelo-launcher-v46.apk",
-  "notes": "Aplicativos da area de trabalho nunca ficam um em cima do outro (novo entra em quadradinho livre, arrastar troca de lugar). Configuracoes reorganizadas: backup em Personalizacao. Arquivos, Musica, Fotos, Videos e Editor: botao Selecionar no topo, selecionar um por um ou todos e Mover para a Lixeira."
+  "versionCode": 41,
+  "versionName": "5.0",
+  "apkUrl": "https://github.com/emanuelxdark7-ship-it/caramelo-launcher-updates/releases/download/v47/caramelo-launcher-v47.apk",
+  "notes": "Barrinha de aplicativos amplia ao passar o mouse (icone cresce e vizinhos acompanham). Animacoes de abrir, fechar, minimizar e restaurar janelas. Liquid Glass em Configuracoes > Personalizacao: vidro transparente com desfoque em todo o launcher. Camera agora pergunta: camera do dispositivo ou de outro dispositivo, com codigo e aplicativo Caramelo Camera para baixar; a camera do outro aparelho aparece numa caixinha que da para mover e redimensionar."
 }
