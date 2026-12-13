@@ -1,6 +1,6 @@
 {
-  "versionCode": 35,
-  "versionName": "4.4",
-  "apkUrl": "https://github.com/emanuelxdark7-ship-it/caramelo-launcher-updates/releases/download/v41/caramelo-launcher-v41.apk",
-  "notes": "Correção do pacote inválido da v40. Atualização automática, Lixeira, Loja de Temas, atalhos de teclado e mouse."
+  "versionCode": 36,
+  "versionName": "4.5",
+  "apkUrl": "https://github.com/emanuelxdark7-ship-it/caramelo-launcher-updates/releases/download/v42/caramelo-launcher-v42.apk",
+  "notes": "IA removida. Correções da verificação geral: notificações, sites mais seguros, arquivos, downloads, bateria, backup automático e ícone."
 }
