@@ -1,6 +1,6 @@
 {
-  "versionCode": 44,
-  "versionName": "5.3",
-  "apkUrl": "https://github.com/emanuelxdark7-ship-it/caramelo-launcher-updates/releases/download/v50/caramelo-launcher-v50.apk",
-  "notes": "Camera em overlay sem congelar ao sair do launcher para o jogo: quadros lidos direto da faixa de video, aparelho mantido acordado e retomada automatica se parar. Transparencia do overlay: em 100% nao da para clicar no que esta embaixo; em 50% (e abaixo de 100%) o toque atravessa e clica no jogo. Aplicativo aberto e minimizado agora aparece na barra de aplicativos com indicador, mesmo se nao estiver fixado nela; tocar restaura. O aplicativo Caramelo Camera nao mudou."
+  "versionCode": 45,
+  "versionName": "5.4",
+  "apkUrl": "https://github.com/emanuelxdark7-ship-it/caramelo-launcher-updates/releases/download/v51/caramelo-launcher-v51.apk",
+  "notes": "Aviso de atualizacao sozinho ao abrir: verifica em segundo plano, mostra selo na barrinha e avisa uma vez por versao. Botao Nao otimizar bateria em Configuracoes > Sistema, para o Android nao matar o overlay da camera em segundo plano. Modo desempenho / reduzir animacoes em Configuracoes > Personalizacao, para tablet fraco nao travar. O aplicativo Caramelo Camera nao mudou."
 }
